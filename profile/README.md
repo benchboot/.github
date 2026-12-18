@@ -28,8 +28,8 @@ Nada pirata: só software livre, gratuito para uso comercial ou licenciado.
 | | Produto | O que é |
 | --- | --- | --- |
 | <img src="bb-live-simbolo.svg" alt="" width="32" height="32"> | **BB Live** | Windows Live (WinPE) com Explorer, menu Iniciar e as ferramentas que o técnico já conhece, mais os testes de GPU, bateria e fonte. Já rodou o BB Live? |
-| | **BB Diag** | Debian Live com o `bb-diag`: testes de GPU, bateria, fonte, CPU e RAM, com laudo gravado no próprio pendrive. |
-| | **BB Maker** | App de Windows que monta o pendrive: instala o Ventoy, baixa as imagens e confere o SHA-256 de cada uma antes de gravar. |
+| <img src="bb-diag-simbolo.svg" alt="" width="32" height="32"> | **BB Diag** | Debian Live com o `bb-diag`: testes de GPU, bateria, fonte, CPU e RAM, com laudo gravado no próprio pendrive. |
+| <img src="bb-maker-simbolo.svg" alt="" width="32" height="32"> | **BB Maker** | App de Windows que monta o pendrive: instala o Ventoy, baixa as imagens e confere o SHA-256 de cada uma antes de gravar. |
 
 ## Como participar
 
