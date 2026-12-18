@@ -19,7 +19,7 @@ Nada pirata: só software livre, gratuito para uso comercial ou licenciado.
 
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18317/badge)](https://www.bestpractices.dev/projects/18317)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/benchboot/benchboot/badge)](https://scorecard.dev/viewer/?uri=github.com/benchboot/benchboot)
-[![Licença: MIT](https://img.shields.io/github/license/benchboot/benchboot)](https://github.com/benchboot/benchboot/blob/main/LICENSE)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](https://github.com/benchboot/benchboot/blob/main/LICENSE)
 
 </div>
 
